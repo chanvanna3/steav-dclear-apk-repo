@@ -1,0 +1,20 @@
+# $teav Dclear APK Library
+
+Official APK / XAPK catalog repository for **$teav Dclear Installer & APKPure Manager**.
+
+## Repository Structure
+- `apps.json` — App catalog index for APK Library
+- `icons/` — App icons (`.png`)
+- **Releases** — Hosted `.apk` and `.xapk` files
+
+## Categories
+- `Social`
+- `Tools`
+- `Khmer Apps`
+- `Games`
+
+## How to Connect in App
+1. Open **$teav Dclear Installer & APKPure Manager**.
+2. Go to the **APK Library** tab.
+3. Click the **Settings** icon beside **Refresh Store**.
+4. Paste the Raw URL of `apps.json` and click **OK**.
